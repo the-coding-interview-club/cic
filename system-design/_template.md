@@ -23,3 +23,7 @@ What the interviewer says to start.
 ## Reference design
 
 See [`solutions/system-design/NN-prompt-name.md`](../solutions/system-design/).
+
+## Last edited
+
+Name · YYYY-MM-DD

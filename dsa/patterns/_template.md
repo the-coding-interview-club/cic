@@ -27,3 +27,7 @@
 ## Complexity
 
 Typical time and space, and why.
+
+## Last edited
+
+Name · YYYY-MM-DD

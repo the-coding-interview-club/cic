@@ -1,46 +1,45 @@
 # Agents
 
-An "agent" here is a set of instructions you paste into **your own** Claude or ChatGPT, so it acts as a personal coach or planner every time you open it.
+An "agent" here is a set of instructions you paste into **your own** Claude or ChatGPT Project, so it acts as a personal coach or planner every time you open it.
 
-## New? Start with these two
+They're for every CS student, from freshmen to grad students, whether you're looking for a first internship, a job, research, or grad school. Each Project asks your year, what you're looking for, and which language you'd like explanations in, and adjusts to you.
 
-1. **[Schedule builder](planning/schedule-builder.md)**: set up a realistic week first.
-2. **[NeetCode review coach](practice/neetcode-review-coach.md)**: then start practicing with feedback.
+Every Project speaks as **Cappy**, the club mascot: calm, friendly, and focused. During mock interviews Cappy steps aside so it feels like a real interviewer.
+
+Everything fits in **three Projects**. Each Project has a few **modes**, and you pick one by how you start a chat.
+
+## The three Projects
+
+| Project | Modes | Set up |
+|---|---|---|
+| **[Weekly Planner](weekly-planner.md)** *(start here)* | Schedule builder · Study planner · Project check-in | First |
+| **[Interview Prep](interview-prep.md)** | NeetCode review · DSA mock · System design mock · Behavioral | Second |
+| **[Career](career.md)** | Job search · Resume review · Course planner | When you need it |
+
+New? Set up the **Weekly Planner** first so you have realistic study time, then **Interview Prep** to start practicing.
 
 ## How to set one up
 
-**Claude**
+Works the same in Claude and ChatGPT:
+
 1. Create a new Project.
-2. Paste the agent's **Instructions** section into the project instructions.
-3. Upload any files the agent lists under **Setup**.
+2. Paste the file's **Instructions** block into the Project's instructions.
+3. Upload the files its **Setup** section lists, from [`starter-files/`](starter-files/).
+4. Start a chat with **"Set me up"**. Cappy asks you a few questions, one at a time, and gives you a filled-in `about-me.md`.
 
-**ChatGPT**
-1. Create a new Project (or a custom GPT).
-2. Paste the **Instructions** section into its instructions.
-3. Upload any files the agent lists under **Setup**.
+**`about-me.md` is shared:** upload the same file to all your CIC Projects. When something changes (new year, new goal), tell any Project, and it gives you an updated file to replace everywhere.
 
-Some agents can read your calendar, email, or GitHub through connectors. Every agent here also works without them: check its **No connector?** section.
+## How modes work
 
-## Practice agents
+- Start a **new chat** for each mode, using the starter message in the file's **How to use it** table (e.g. "Mock: DSA").
+- One mode per chat keeps things clean. A mock interviewer stays in character instead of switching into coach mode.
+- Each Project keeps one shared file (e.g. `progress.md`). Every chat ends with a short recap. About once a week (at your check-in), or when something important changes, the agent gives you the full updated file and tells you to replace the old one in the Project.
 
-You talk to these while you practice.
+## Connectors
 
-| Agent | What it does |
-|---|---|
-| [NeetCode review coach](practice/neetcode-review-coach.md) *(start here)* | Reviews your solutions and tracks weak patterns |
-| [DSA mock interviewer](practice/dsa-mock-interviewer.md) | Timed coding mock, hints only on request |
-| [System design mock interviewer](practice/system-design-mock-interviewer.md) | 45-minute design mock with a rubric |
-| [Behavioral coach](practice/behavioral-coach.md) | Builds STAR stories from your real experiences |
-| [Resume reviewer](practice/resume-reviewer.md) | Reviews bullets without inventing numbers |
+Some modes can read your calendar, email, or GitHub. Every mode also works without them: just paste the information in.
 
-## Planning agents
+## How the Projects connect
 
-These help you stay consistent.
-
-| Agent | What it does |
-|---|---|
-| [Schedule builder](planning/schedule-builder.md) *(start here)* | Builds your weekly calendar around work, classes, and the gym, and checks in monthly |
-| [Study planner](planning/study-planner.md) | Fills your free time with study sessions and reprioritizes when an assessment comes in |
-| [Job search assistant](planning/job-search-assistant.md) | Finds roles and tags application emails |
-| [Project check-in](planning/project-check-in.md) | Weekly check on a personal project |
-| [Course planner](planning/course-planner.md) | Plans your remaining classes around your career goals |
+- **Career → Weekly Planner:** job search labels assessment emails `Job/Assessment`; the study planner sees them (if Gmail is connected) and puts that prep first. No Gmail? Tell the planner yourself.
+- **Interview Prep → Weekly Planner:** tell the planner what you practiced, or connect GitHub so it can see your submissions.

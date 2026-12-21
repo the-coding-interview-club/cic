@@ -23,3 +23,7 @@ AI can help you investigate and explain. You decide on the fix and explain it.
 ## Reference answer
 
 `solutions/ai-assisted-coding/debugging-tickets/NN-ticket-name/`
+
+## Last edited
+
+Name · YYYY-MM-DD

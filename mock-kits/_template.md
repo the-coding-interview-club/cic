@@ -1,6 +1,6 @@
 # Kit name
 
-**Type:** DSA / System design / AI-assisted · **Time:** 45 min · **Author:** Name
+**Type:** DSA / System design / AI-assisted · **Time:** 45 min
 
 ## For the interviewer only
 
@@ -25,3 +25,7 @@ What you say to the candidate.
 ## Scoring
 
 Use the [interviewer rubric](interviewer-rubric.md).
+
+## Last edited
+
+Name · YYYY-MM-DD
