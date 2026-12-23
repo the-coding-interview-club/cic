@@ -1,0 +1,21 @@
+name: Idea or fix
+description: Spotted a typo or have an idea for the repo? Tell us!
+title: "[Idea/Fix] "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is it?
+      options:
+        - Typo or mistake
+        - Idea for a new problem or topic
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What and where (a file or link helps). Please don't share personal info.
+    validations:
+      required: true

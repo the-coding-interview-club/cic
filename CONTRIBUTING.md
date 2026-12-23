@@ -14,7 +14,7 @@ Thanks for helping the club grow this repo! Contributions are currently open to 
 
 **Submit your material by end of day Friday** of the week you presented.
 
-1. Add your content to the matching folder (see below).
+1. Add your content to the matching folder (see below). Solutions go in `solutions/` now, after the session, never before it.
 2. Add one line to [`sessions.md`](sessions.md): date, topic, presenter, links.
 3. Open a PR.
 

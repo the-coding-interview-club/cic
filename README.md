@@ -2,8 +2,6 @@
 
 Practice material and AI agents to help every CS student, from freshmen to grad students, prepare for DSA and system design interviews for internships, jobs, and research, and stay consistent while doing it (•̀ᴗ•́)و
 
-> **Draft:** this repo is a work in progress and is being reviewed by CIC leads.
-
 ## Start here
 
 Pick the path that fits what you need right now:
